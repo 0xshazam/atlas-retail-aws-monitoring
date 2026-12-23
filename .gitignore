@@ -1,0 +1,15 @@
+/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+*.tfplan
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+*.pem
+*.key
+*.csv
+/clients/
+/evidence/
+/screenshots/

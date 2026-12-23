@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars and replace the example values.
+aws_profile         = "your-sandbox-profile"
+region              = "eu-west-3"
+expected_account_id = "REPLACE_WITH_12_DIGIT_ACCOUNT_ID"
+suffix              = "ab1234"
+defender_cidr       = "192.0.2.10/32"
+ssh_public_key_path = "~/.ssh/id_ed25519.pub"
+budget_email        = "you@example.com"
